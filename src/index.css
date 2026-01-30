@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0D9488;
+  --primary-light: #2DD4BF;
+  --primary-dark: #0F766E;
+  --secondary: #F59E0B;
+  --secondary-light: #FBBF24;
+  --secondary-dark: #D97706;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+  font-family: 'Inter', 'Hind Madurai', system-ui, -apple-system, sans-serif;
+}
+
+.font-tamil {
+  font-family: 'Hind Madurai', sans-serif;
+}
+
+.glass-morphism {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}

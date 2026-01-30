@@ -1,0 +1,20 @@
+{
+    "common": {
+        "appName": "Vadagai Veedu",
+        "search": "Search",
+        "login": "Login",
+        "register": "Create Account",
+        "signup": "Sign Up",
+        "owner": "House Owner",
+        "tenant": "Tenant",
+        "admin": "Admin",
+        "language": "Language",
+        "english": "English",
+        "tamil": "Tamil"
+    },
+    "home": {
+        "heroTitle": "Find Your Perfect Home",
+        "heroSubtitle": "Simple, trusted rental marketplace for your city.",
+        "featuredProperties": "Featured Properties"
+    }
+}
